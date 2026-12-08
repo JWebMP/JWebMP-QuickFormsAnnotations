@@ -28,9 +28,9 @@ public @interface NumberField
 
 	int scale() default -1;
 
-	int minimumValue() default Integer.MIN_VALUE;
+	int minimumValue() default AnnotationDefaults.UNSET_INT;
 
-	int maximumValue() default Integer.MIN_VALUE;
+	int maximumValue() default AnnotationDefaults.UNSET_INT;
 
 	double step() default 0d;
 

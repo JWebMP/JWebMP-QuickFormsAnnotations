@@ -28,9 +28,9 @@ public @interface DecimalField
 
 	int scale() default -1;
 
-	double minimumValue() default Double.MIN_VALUE;
+	double minimumValue() default AnnotationDefaults.UNSET_DOUBLE;
 	
-	double maximumValue() default Double.MIN_VALUE;
+	double maximumValue() default AnnotationDefaults.UNSET_DOUBLE;
 
 	double step() default 0d;
 

@@ -21,7 +21,7 @@ public @interface ResetButtonField
 	 *
 	 * @return
 	 */
-	Class eventClass();
+	Class<?> eventClass();
 
 	String style() default "";
 

@@ -21,7 +21,7 @@ public @interface CancelButtonField
 	 *
 	 * @return
 	 */
-	Class eventClass();
+	Class<?> eventClass();
 
 	String style() default "";
 

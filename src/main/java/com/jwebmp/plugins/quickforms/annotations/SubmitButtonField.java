@@ -21,7 +21,7 @@ public @interface SubmitButtonField
 	 *
 	 * @return
 	 */
-	Class eventClass();
+	Class<?> eventClass();
 
 	boolean activeOnFormValidationOnly() default true;
 

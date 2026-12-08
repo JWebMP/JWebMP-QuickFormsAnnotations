@@ -38,9 +38,9 @@ public @interface TelephoneField
 
 	String classes() default "";
 
-	int minLength() default Integer.MIN_VALUE;
+	int minLength() default AnnotationDefaults.UNSET_INT;
 
-	int maxLength() default Integer.MIN_VALUE;
+	int maxLength() default AnnotationDefaults.UNSET_INT;
 
 	boolean required() default false;
 
